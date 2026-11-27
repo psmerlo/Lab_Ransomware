@@ -1,0 +1,24 @@
+
+--- Sessão iniciada em 2026-11-25 21:22:35 ---
+[CMD]rteste de captg[BACKSPACE]ra[BACKSPACE][BACKSPACE][BACKSPACE]tura de um keylooger 
+
+[ALT][TAB][ALT][TAB][TAB][ALT][TAB]
+--- Sessão encerrada em 2026-11-25 21:23:07 (ESC) ---
+
+--- Sessão iniciada em 2026-11-25 21:25:16 ---
+[CMD]rnovo teste de captura de arquivos 
+--- Sessão encerrada em 2026-11-25 21:25:28 (ESC) ---
+
+--- Sessão iniciada em 2026-11-25 21:27:08 ---
+tete
+--- Sessão encerrada em 2026-11-25 21:27:13 (ESC) ---
+
+--- Sessão iniciada em 2026-11-25 21:41:45 ---
+Testando a captura de digitacao de teclas
+
+--- Sessão encerrada em 2026-11-25 21:42:05 (ESC) ---
+
+--- Sessão iniciada em 2026-11-25 21:43:02 ---
+Mis[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]Mais um teste de captura de teclas em lugar algum
+
+--- Sessão encerrada em 2026-11-25 21:43:28 (ESC) ---
